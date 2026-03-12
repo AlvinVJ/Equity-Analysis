@@ -53,7 +53,7 @@ The primary objective is to streamline equity market analysis by providing a str
    ```
 
 ### Installation
-Since the project uses a custom environment loader, no external dependencies like `python-dotenv` are strictly required, making it easy to run on various systems (including Arch Linux).
+Since the project uses a custom environment loader, no external dependencies like `python-dotenv` are strictly required, making it easy to run on various systems.
 
 ## Usage
 To process data for a specific date range, update the dates in `run_bulk.py` and run:
